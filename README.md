@@ -1,4 +1,4 @@
-# Wojaks_Nughtmares_Demo
+# Wojaks_Nightmares_Demo
 Demo Phase
 cat > /mnt/user-data/outputs/wojaks_nightmare_v2.html << 'GAMEEOF'
 <!DOCTYPE html>
